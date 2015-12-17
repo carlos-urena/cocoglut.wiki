@@ -26,3 +26,13 @@ The current (Dic-15) solution provided by Apple is an implementation for GLUT wh
     void glutReshapeFunc  ( ReshapeCBPType  func );
     void glutMotionFunc   ( MotionCBPType   func );
     void glutIdleFunc     ( IdleCBPType     func );
+
+Callback function pointer types are defined as follows:
+
+    typedef void (* KeyboardCBPType ) ( unsigned char key, int x, int y ) ;
+    typedef void (* SpecialCBPType  ) ( int key, int x, int y ) ;
+    typedef void (* DisplayCBPType  ) ( void ) ;
+    typedef void (* MouseCBPType    ) ( int button, int state, int x, int y );
+    typedef void (* ReshapeCBPType  ) ( int width, int height );
+    typedef void (* MotionCBPType   ) ( int x, int y ) ;
+    typedef void (* IdleCBPType     ) ( void ) ;
