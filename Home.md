@@ -8,7 +8,7 @@ The current (Dic-15) solution provided by Apple is an implementation for GLUT wh
 ## List of already implemented GLUT functions:
 
 
-    int  glutCreateWindow       ( const char *name );  // deviation from glut: I use 'const' here
+    int  glutCreateWindow       ( const char *name ); 
     void glutDestroyWindow      ( int win );
     int  glutGetWindow          ( void );
     void glutSetWindow          ( int win );
